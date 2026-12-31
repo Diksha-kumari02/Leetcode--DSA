@@ -14,6 +14,9 @@ public:
     bool checkTree(TreeNode* root) {
 
         if(root==NULL) return 0;
+        if(root->left == NULL || root->right == NULL)
+            return false;
+
         return root->val==root->left->val + root->right->val;
        
     }
